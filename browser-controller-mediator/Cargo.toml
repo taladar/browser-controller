@@ -63,8 +63,5 @@ tracing-subscriber = { workspace = true }
 [target.'cfg(target_os = "linux")'.dependencies]
 tracing-journald = { workspace = true }
 
-[dev-dependencies]
-pretty_assertions = { workspace = true }
-
 [lints]
 workspace = true

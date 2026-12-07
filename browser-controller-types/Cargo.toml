@@ -15,12 +15,12 @@ exclude = [".env", "cliff.toml", "tarpaulin-report.html", "tarpaulin-report.json
 
 [dependencies]
 serde = { workspace = true }
-serde_json = { workspace = true }
 thiserror = { workspace = true }
 zeroize = { workspace = true }
 
 [dev-dependencies]
 pretty_assertions = { workspace = true }
+serde_json = { workspace = true }
 
 [lints]
 workspace = true

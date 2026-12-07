@@ -48,7 +48,7 @@ xpi_path="${DIST_DIR}/browser-controller-${version}.xpi"
 echo "Firefox: ${xpi_path}"
 
 # Clean staging dir for Chrome build.
-rm -f "${tmpdir}"/*
+rm -f "${tmpdir:?}"/*
 
 # --- Chrome/Chromium/Edge/Brave (.zip) ---
 # Use manifest.chrome.json which includes Chrome-specific permissions

@@ -22,7 +22,7 @@ which = "8"
 zip = { version = "9", default-features = false, features = ["deflate"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-niri-ipc = "=25.11.0"
+niri-ipc = "=26.4.0"
 
 [dev-dependencies]
 pretty_assertions = { workspace = true }
