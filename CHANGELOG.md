@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.10 - 2026-12-09 10:46:57Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(release)* Drop the macOS release builds
+- *(dependencies)* Update dependencies
+
 ## 0.2.9 - 2026-12-07 17:03:22Z
 
 ### ⚙️ Miscellaneous Tasks
