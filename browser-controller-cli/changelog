@@ -1,3 +1,8 @@
+browser-controller-cli (0.2.11-1) unstable; urgency=medium
+
+  * Miscellaneous tasks - dependencies - Update dependencies
+
+ -- Matthias Hörmann <mhoermann@gmail.com>  Fri, 01 Jan 2027 14:01:47 +0100
 browser-controller-cli (0.2.10-1) unstable; urgency=medium
 
   * Miscellaneous tasks - dependencies - Update dependencies
