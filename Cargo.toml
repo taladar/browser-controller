@@ -33,16 +33,16 @@ regex = "1"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 sysinfo = { version = "0.40", default-features = false, features = ["system"] }
-thiserror = "2.0.21"
-tokio = { version = "1.54.1", features = ["full"] }
-tracing = "0.1.44"
-tracing-appender = "0.2.5"
+thiserror = "2.0.30"
+tokio = { version = "1.55.1", features = ["full"] }
+tracing = "0.1.45"
+tracing-appender = "0.2.6"
 tracing-journald = "0.3.2"
-tracing-subscriber = { version = "0.3.23", features = [
+tracing-subscriber = { version = "0.3.24", features = [
   "env-filter",
   "tracing-log",
 ] }
-uuid = { version = "1.29", features = ["v4"] }
+uuid = { version = "1.30", features = ["v4"] }
 zeroize = { version = "1", features = ["serde"] }
 
 [workspace.lints.rust]
